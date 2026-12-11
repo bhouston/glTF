@@ -1,0 +1,52 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "EXT_lights_rect Light Properties",
+    "type": "object",
+    "description": "A one-sided rectangular area light.",
+    "allOf": [
+        { "$ref": "https://schema.khronos.org/gltf/2.0/specification/glTFChildOfRootProperty.schema.json" }
+    ],
+    "properties": {
+        "color": {
+            "type": "array",
+            "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+            },
+            "minItems": 3,
+            "maxItems": 3,
+            "description": "The linear RGB multiplier for the emitted light.",
+            "default": [ 1.0, 1.0, 1.0 ]
+        },
+        "intensity": {
+            "type": "number",
+            "description": "The unmodulated white-source luminance in candela per square metre.",
+            "minimum": 0,
+            "default": 1.0
+        },
+        "width": {
+            "type": "number",
+            "description": "The full extent of the emitter along its local X axis, in metres.",
+            "exclusiveMinimum": 0
+        },
+        "height": {
+            "type": "number",
+            "description": "The full extent of the emitter along its local Y axis, in metres.",
+            "exclusiveMinimum": 0
+        },
+        "map": {
+            "$ref": "https://schema.khronos.org/gltf/2.0/specification/glTFid.schema.json",
+            "description": "The index of the emission texture in the glTF textures array."
+        },
+        "castsShadow": {
+            "type": "boolean",
+            "description": "Whether scene geometry occludes the light's direct contribution.",
+            "default": false
+        },
+        "name": {},
+        "extensions": {},
+        "extras": {}
+    },
+    "required": [ "width", "height" ]
+}

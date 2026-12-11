@@ -1,0 +1,17 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "EXT_lights_rect glTF Node Extension",
+    "type": "object",
+    "allOf": [
+        { "$ref": "https://schema.khronos.org/gltf/2.0/specification/glTFProperty.schema.json" }
+    ],
+    "properties": {
+        "light": {
+            "$ref": "https://schema.khronos.org/gltf/2.0/specification/glTFid.schema.json",
+            "description": "The index of the rectangular light instantiated by this node."
+        },
+        "extensions": {},
+        "extras": {}
+    },
+    "required": [ "light" ]
+}

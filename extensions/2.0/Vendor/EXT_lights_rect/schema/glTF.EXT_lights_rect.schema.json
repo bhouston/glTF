@@ -1,0 +1,19 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "EXT_lights_rect glTF Document Extension",
+    "type": "object",
+    "allOf": [
+        { "$ref": "https://schema.khronos.org/gltf/2.0/specification/glTFProperty.schema.json" }
+    ],
+    "properties": {
+        "lights": {
+            "type": "array",
+            "description": "Rectangular area lights that may be instantiated by nodes.",
+            "items": { "$ref": "light.schema.json" },
+            "minItems": 1
+        },
+        "extensions": {},
+        "extras": {}
+    },
+    "required": [ "lights" ]
+}
